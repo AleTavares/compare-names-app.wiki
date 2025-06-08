@@ -12,7 +12,7 @@ Este projeto é uma aplicação simples que permite aos usuários comparar nomes
 
 ## Início Rápido
 * [Configuração do Ambiente](https://github.com/SEUREPOSÍTÓRIO/wiki/Configurao-do-Ambiente) (Link para a página de configuração)
-* [Como Usar o Sistema](https://github.com/SEUREPOSÍTÓRIO/wiki/Como-Usar-o-Sistema) (Link para a página de uso)
+* [Como Usar o Sistema](https://github.com/AleTavares/compare-names-app/wiki/Como-Usar-o-Sistema) 
 * [Estrutura do Projeto](https://github.com/SEUREPOSÍTÓRIO/wiki/Estrutura-do-Projeto) (Link para a página de estrutura)
 * [Como Contribuir](https://github.com/SEUREPOSÍTÓRIO/wiki/Como-Contribuir) (Link para a página de contribuição)
 
