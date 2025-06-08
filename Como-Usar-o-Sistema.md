@@ -1,4 +1,4 @@
-## Uso
+## Utilizando o Sistema
 
 1. Execute a aplicação:
    ```
