@@ -4,3 +4,4 @@
 * [Como Usar o Sistema](https://github.com/AleTavares/compare-names-app/wiki/Como-Usar-o-Sistema) 
 * [Estrutura do Projeto](https://github.com/AleTavares/compare-names-app/wiki/Estrutura-do-Projeto)
 * [Como Contribuir](https://github.com/AleTavares/compare-names-app/wiki/Como-Contribuir)
+* [TESTE](https://github.com/AleTavares/compare-names-app/wiki/teste)
